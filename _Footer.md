@@ -1,0 +1,1 @@
+For tutorials, go to the [Resources page](https://github.com/WWEMGamer2/BasicBot/wiki/resources).
