@@ -1,0 +1,1 @@
+Official Wiki for BasicBot. Wait for [W7vern's Tutorials!!](https://www.youtube.com/channel/UCx6UjAbdb5ZHeBWtI6YBhXQ)!!
