@@ -24,6 +24,6 @@ async def command_name_here(ctx):
 ```python
 
 ```
-> :warning: **If you put your argument *before ctx***, the command will not function. Example: `async def command_name_here(arg,ctx):`
+> :warning: **If you put your argument *before ctx***, the command will not function. Example: `async def command_name_here(arg,ctx):` Always put arguments after ctx. If you want the user to not require an argument in a command, use this: `async def command_name_here(ctx,arg=None):` for this, always put an equal sign pointing to `None`, like in the code.
 
 **New tutorials** coming soon!
