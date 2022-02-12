@@ -24,6 +24,6 @@ async def command_name_here(ctx):
 ```python
 
 ```
-> :warning: **If you put your argument *before ctx*, the command will not function. Example: `async def command_name_here(arg,ctx):`
+> :warning: **If you put your argument *before ctx***, the command will not function. Example: `async def command_name_here(arg,ctx):`
 
 **New tutorials** coming soon!
