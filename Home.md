@@ -8,7 +8,7 @@ Welcome to the BasicBot wiki!
 
 # How to create commands:
 1. Go to the `bot.py` file in your Replit.
-2. Ensure your Replit isn't running.
+2. Ensure your Repl project isn't running.
 3. Paste this code into your `bot.py` file:
 ```python
 @bot.command()
@@ -16,5 +16,14 @@ async def command_name_here(ctx):
   # Any logic you want to execute here..
 ```
 > :warning: **If you don't have CTX as an attribute,** The COMMAND WILL NOT FUNCTION.
+
+# Supporting command arguments:
+1. Go to the `bot.py` file in your Replit.
+2. Ensure your Repl project isn't running.
+3. Get the command you want to edit, and put one argument next to **ctx**:
+```python
+
+```
+> :warning: **If you put your argument *before ctx*, the command will not function. Example: `async def command_name_here(arg,ctx):`
 
 **New tutorials** coming soon!
