@@ -15,6 +15,6 @@ Welcome to the BasicBot wiki!
 async def command_name_here(ctx):
   # Any logic you want to execute here..
 ```
-> :warning: **If you don't have CTX as an attribute,**: The COMMAND WILL NOT FUNCTION.
+> :warning: **If you don't have CTX as an attribute,** The COMMAND WILL NOT FUNCTION.
 
 **New tutorials** coming soon!
