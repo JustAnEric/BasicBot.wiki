@@ -1,1 +1,1 @@
-BasicBot WIKI - Made by EricxPlayzxYT and W7vern.
+BasicBot WIKI - Made by @WWEMGamer2 and @Cynamical on Github.
